@@ -1,0 +1,7 @@
+{
+  "name": "vault",
+  "version": "1.0.0",
+  "description": "Deploy and interact with a time-locked native-token vault (Piggy Bank / SimpleVault) on Pharos Network. Deposit PHRS, check time remaining, and withdraw after the lock expires.",
+  "dependsOn": ["verifier"],
+  "keywords": ["vault", "piggy bank", "time lock", "timelock", "lock PHRS", "deposit", "withdraw", "savings", "escrow", "native token", "block.timestamp"]
+}

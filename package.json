@@ -1,0 +1,50 @@
+{
+  "name": "pharos-codex",
+  "version": "1.0.0",
+  "description": "Composable on-chain operation modules for AI agents on the Pharos Network",
+  "type": "module",
+  "bin": {
+    "pharos-codex": "toolkit/dist/index.js"
+  },
+  "files": [
+    "toolkit/dist/",
+    "modules/",
+    "base/"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=toolkit",
+    "test": "npm run test --workspace=toolkit",
+    "prepublishOnly": "npm run build"
+  },
+  "workspaces": ["toolkit"],
+  "dependencies": {
+    "@inquirer/prompts": "^8.5.2",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "pharos",
+    "blockchain",
+    "solidity",
+    "foundry",
+    "erc20",
+    "erc721",
+    "erc1155",
+    "gnosis-safe",
+    "x402",
+    "ai-agent",
+    "onchain",
+    "modules"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skillspharos-hub/pharos-codex.git"
+  },
+  "license": "MIT"
+}

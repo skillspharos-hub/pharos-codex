@@ -1,0 +1,7 @@
+{
+  "name": "token-studio",
+  "version": "1.0.0",
+  "description": "Deploy and manage ERC20, ERC721, and ERC1155 tokens on Pharos Network using audited OpenZeppelin contracts. Handles deploy, verify, mint, burn, pause, and ownership transfer.",
+  "dependsOn": ["deployer", "verifier"],
+  "keywords": ["token", "erc20", "erc721", "erc1155", "nft", "mint", "burn", "pause", "deploy token", "create token", "fungible", "non-fungible"]
+}
